@@ -1,5 +1,31 @@
 # Line Follower Robot with Traffic Sign Recognition (Raspberry Pi 5)
 
+## Computer Vision / dissertation extension
+
+The project is being extended with pedestrian and vehicle detection, traffic-sign
+classification and reactive motion decisions. The existing robot code is the
+bachelor-project baseline.
+
+**Checkpoint 1 — Dataset and DataLoader:** the GTSRB traffic-sign classification
+pipeline is implemented in [`cv3/`](cv3/README.md), with reproducible train/val/test
+manifests, preprocessing, training-only augmentation and three PyTorch DataLoaders.
+This is the sign-classification component described in the project proposal;
+YOLO object detection and BDD100K adaptation are separate subsequent steps.
+
+Quick verification from the repository root (Python 3.11+):
+
+```bash
+python -m pip install -r cv3/requirements.txt
+python -m cv3.prepare_data --download
+python -m cv3.check_data --full
+```
+
+See the [data verification report](cv3/reports/data_check.json),
+[split metadata](cv3/splits/gtsrb/metadata.json) and
+[validation examples](cv3/reports/val_preview.jpg).
+
+## Bachelor-project baseline
+
 This repository contains the source code and documentation for my bachelor diploma project:  
 **"Sistem mecatronic de tip line follower cu recunoaștere a semnelor de circulație bazat pe platforma Raspberry Pi"**.
 

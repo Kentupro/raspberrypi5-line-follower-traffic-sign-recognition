@@ -1,0 +1,36 @@
+{
+  "dataset": "GTSRB",
+  "task": "classification",
+  "full_check": true,
+  "python": "3.12.14",
+  "torch": "2.15.0+cpu",
+  "torchvision": "0.29.2+cpu",
+  "image_size": 64,
+  "batch_size": 32,
+  "num_workers": 0,
+  "image_overlap": 0,
+  "train_val_track_overlap": 0,
+  "splits": {
+    "train": {
+      "images": 31379,
+      "checked_images_in_batches": 31379,
+      "checked_batches": 981,
+      "classes": 43,
+      "manifest_sha256": "76c617a279db31779c24ec79d039741f1541ced260cb34176fa9a0a926aab55b"
+    },
+    "val": {
+      "images": 7830,
+      "checked_images_in_batches": 7830,
+      "checked_batches": 245,
+      "classes": 43,
+      "manifest_sha256": "96a8036aa02070b6f68b00cef6e42c54bc83190bc8b0a5cc478bfd58df99f23e"
+    },
+    "test": {
+      "images": 12630,
+      "checked_images_in_batches": 12630,
+      "checked_batches": 395,
+      "classes": 43,
+      "manifest_sha256": "d82296d64e0759c993027ee99c6a30dfd73ddedf06cd2d52138bdb8e11322c20"
+    }
+  }
+}

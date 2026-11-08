@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/
+*.pt
+*.onnx
+*.ncnn.param
+*.ncnn.bin
+runs/
+.DS_Store
