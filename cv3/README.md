@@ -1,5 +1,7 @@
 # CV3 — Dataset și DataLoader
 
+Continuarea pentru **commit #2: [model, antrenare, testare și checkpoint-uri](MODEL.md)**.
+
 Continuarea proiectului de licență în același repository. Primul checkpoint
 implementează datele pentru **clasificarea indicatoarelor rutiere**, componenta CNN
 pe decupaje din descrierea proiectului. Detectorul YOLO va furniza ulterior
@@ -136,6 +138,7 @@ interșanjabile cu ID-urile COCO sau cu cele din `model_test.pt` de la licență
 
 ![Exemple din validation](reports/val_preview.jpg)
 
-Rezultatele de aici verifică fluxul de date. Nu sunt rezultate de acuratețe ale
-unui model antrenat. BDD100K, evaluarea YOLO preantrenat, fine-tuning-ul și testele
-pe robot sunt etapele următoare ale aceluiași proiect.
+Raportul `reports/data_check.json` verifică fluxul de date și nu reprezintă o
+măsurare a acurateței. Modelul și rezultatele clasificării sunt documentate în
+[MODEL.md](MODEL.md). BDD100K, evaluarea YOLO preantrenat, fine-tuning-ul detectorului
+și testele pe robot sunt etapele următoare ale aceluiași proiect.

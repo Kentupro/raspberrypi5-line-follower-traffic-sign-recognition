@@ -2,6 +2,9 @@
 
 ## Computer Vision / dissertation extension
 
+**Checkpoint 2 — Model preparation:** [architecture, training, evaluation,
+plots and resumable checkpoints](cv3/MODEL.md).
+
 The project is being extended with pedestrian and vehicle detection, traffic-sign
 classification and reactive motion decisions. The existing robot code is the
 bachelor-project baseline.

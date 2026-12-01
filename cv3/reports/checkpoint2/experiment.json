@@ -1,0 +1,19 @@
+{
+  "training_epochs": 4,
+  "resumed_after_epoch": 3,
+  "training_images_per_epoch": 31379,
+  "validation_images_per_epoch": 7830,
+  "test_images": 12630,
+  "best_epoch": 4,
+  "selection": "minimum validation cross-entropy loss",
+  "initialization": "random; no pretrained weights",
+  "parameters": 92091,
+  "seed": 42,
+  "eight_unit_tests_passed": true,
+  "exact_restart_test": "synthetic CPU data, model/optimizer/scheduler/metrics equality",
+  "artifact": "cv3/artifacts/checkpoint2/best.pt.gz",
+  "artifact_sha256": "f01185cfc2be2e70841971b352a87be919ebd03bbbc26fdfea9d4a548824efcc",
+  "test_accuracy": 0.8817102137767221,
+  "test_macro_f1": 0.8344049848764384,
+  "test_loss": 0.3806597297236925
+}

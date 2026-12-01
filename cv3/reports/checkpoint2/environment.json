@@ -1,0 +1,20 @@
+{
+  "python": "3.12.14",
+  "torch": "2.15.0+cpu",
+  "parameters": 92091,
+  "config": {
+    "batch_size": 128,
+    "image_size": 64,
+    "num_workers": 0,
+    "seed": 42,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "threads": 2,
+    "device": "cpu",
+    "manifest_sha256": {
+      "train": "76c617a279db31779c24ec79d039741f1541ced260cb34176fa9a0a926aab55b",
+      "val": "96a8036aa02070b6f68b00cef6e42c54bc83190bc8b0a5cc478bfd58df99f23e",
+      "test": "d82296d64e0759c993027ee99c6a30dfd73ddedf06cd2d52138bdb8e11322c20"
+    }
+  }
+}

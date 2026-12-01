@@ -1,0 +1,13 @@
+test_invalid_fraction_or_single_track_is_rejected (test_data.DataProtocolTests.test_invalid_fraction_or_single_track_is_rejected) ... ok
+test_leakage_is_rejected (test_data.DataProtocolTests.test_leakage_is_rejected) ... ok
+test_loaders_shapes_last_batch_and_evaluation (test_data.DataProtocolTests.test_loaders_shapes_last_batch_and_evaluation) ... ok
+test_rgb_conversion_and_missing_image (test_data.DataProtocolTests.test_rgb_conversion_and_missing_image) ... ok
+test_tracks_are_stratified_reproducible_and_disjoint (test_data.DataProtocolTests.test_tracks_are_stratified_reproducible_and_disjoint) ... ok
+test_known_confusion_metrics (test_model.ModelTests.test_known_confusion_metrics) ... ok
+test_logits_shape_and_parameter_count (test_model.ModelTests.test_logits_shape_and_parameter_count) ... ok
+test_resume_matches_uninterrupted_training (test_model.ModelTests.test_resume_matches_uninterrupted_training) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.256s
+
+OK
